@@ -1,0 +1,17 @@
+{
+  "name": "plugin-opicai",
+  "owner": {
+    "name": "OpicAI",
+    "url": "https://opicai.it"
+  },
+  "metadata": {
+    "description": "Plugin gratuiti di OpicAI per Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "anonimizza-dati",
+      "source": "./anonimizza-dati",
+      "description": "Toglie i dati personali da un testo prima di incollarlo in un chatbot, e li rimette dopo."
+    }
+  ]
+}
