@@ -1,0 +1,9 @@
+{
+  "name": "anonimizza-dati",
+  "version": "1.0.0",
+  "description": "Toglie i dati personali da un testo prima di incollarlo in un chatbot, e li rimette dopo. Di Amir Piccardo, DPO di OpicAI.",
+  "author": { "name": "OpicAI", "url": "https://opicai.it" },
+  "homepage": "https://opicai.it",
+  "license": "MIT",
+  "keywords": ["privacy", "gdpr", "anonimizzazione", "dpo", "chatgpt"]
+}
