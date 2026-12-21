@@ -1,0 +1,9 @@
+{
+  "name": "risposte-recensioni",
+  "version": "1.0.0",
+  "description": "Scrive le risposte alle recensioni Google di un ristorante o di un'attività: nel tono del locale, con dettagli veri, senza rivelare dati dei clienti.",
+  "author": { "name": "OpicAI", "url": "https://opicai.it" },
+  "homepage": "https://opicai.it",
+  "license": "MIT",
+  "keywords": ["recensioni", "google", "ristoranti", "tripadvisor", "reputazione"]
+}
