@@ -12,6 +12,11 @@
       "name": "anonimizza-dati",
       "source": "./anonimizza-dati",
       "description": "Toglie i dati personali da un testo prima di incollarlo in un chatbot, e li rimette dopo."
+    },
+    {
+      "name": "risposte-recensioni",
+      "source": "./risposte-recensioni",
+      "description": "Scrive le risposte alle recensioni Google di un ristorante o di un'attività, nel tono del locale e senza rivelare dati dei clienti."
     }
   ]
 }
