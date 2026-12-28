@@ -1,8 +1,8 @@
-# Risposte alle recensioni – plugin gratuito di PIC AI per Claude
+# Risposte alle recensioni – plugin gratuito di EPIC AI per Claude
 
 Rispondere a tutte le recensioni Google aiuta il locale, ma richiede tempo. Questo plugin scrive le risposte per te: una alla volta o tutte insieme, nel tono della tua attività. Tu le controlli e le copi su Google.
 
-Creato da [PIC AI](https://opicai.it).
+Creato da [EPIC AI](https://picaiautomation.it).
 
 ## Cosa fa
 - Ti chiede una volta sola le informazioni del locale: nome, chi firma, tono, contatto per i reclami.

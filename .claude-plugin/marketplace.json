@@ -1,11 +1,11 @@
 {
   "name": "plugin-opicai",
   "owner": {
-    "name": "PIC AI",
-    "url": "https://opicai.it"
+    "name": "EPIC AI",
+    "url": "https://picaiautomation.it"
   },
   "metadata": {
-    "description": "Plugin gratuiti di PIC AI per Claude Code"
+    "description": "Plugin gratuiti di EPIC AI per Claude Code"
   },
   "plugins": [
     {

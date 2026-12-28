@@ -5,7 +5,7 @@ description: Toglie i dati personali da un testo (email, codici fiscali, telefon
 
 # Anonimizza dati
 
-Creato da Amir Piccardo (DPO, PIC AI). Serve a rispettare la minimizzazione dei dati (art. 5 GDPR) quando si usa un chatbot: si incolla il testo senza dati personali e si rimettono i dati solo alla fine, sul proprio computer.
+Creato da Amir Piccardo (DPO, EPIC AI). Serve a rispettare la minimizzazione dei dati (art. 5 GDPR) quando si usa un chatbot: si incolla il testo senza dati personali e si rimettono i dati solo alla fine, sul proprio computer.
 
 ## Come lavorare
 
