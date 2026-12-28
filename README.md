@@ -1,10 +1,10 @@
-# Plugin gratuiti di OpicAI per Claude
+# Plugin gratuiti di PIC AI per Claude
 
-Raccolta dei plugin gratuiti di [OpicAI](https://opicai.it) per Claude Code.
+Raccolta dei plugin gratuiti di [PIC AI](https://opicai.it) per Claude Code.
 
 ## Come si installano
 ```
-/plugin marketplace add teamopicai/plugin-opicai
+/plugin marketplace add amirpiccardo/plugin-opicai
 /plugin install anonimizza-dati@plugin-opicai
 /plugin install risposte-recensioni@plugin-opicai
 ```

@@ -1,8 +1,8 @@
-# Risposte alle recensioni – plugin gratuito di OpicAI per Claude
+# Risposte alle recensioni – plugin gratuito di PIC AI per Claude
 
 Rispondere a tutte le recensioni Google aiuta il locale, ma richiede tempo. Questo plugin scrive le risposte per te: una alla volta o tutte insieme, nel tono della tua attività. Tu le controlli e le copi su Google.
 
-Creato da [OpicAI](https://opicai.it).
+Creato da [PIC AI](https://opicai.it).
 
 ## Cosa fa
 - Ti chiede una volta sola le informazioni del locale: nome, chi firma, tono, contatto per i reclami.
@@ -22,7 +22,7 @@ Risposta:
 
 ## Installazione (Claude Code)
 ```
-/plugin marketplace add teamopicai/plugin-opicai
+/plugin marketplace add amirpiccardo/plugin-opicai
 /plugin install risposte-recensioni@plugin-opicai
 ```
 Poi incolla le recensioni e chiedi: *"rispondi a queste recensioni"*.

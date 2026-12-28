@@ -1,8 +1,8 @@
-# Anonimizza dati – plugin gratuito di OpicAI per Claude
+# Anonimizza dati – plugin gratuito di PIC AI per Claude
 
 Prima di incollare una mail, un preventivo o un documento in ChatGPT o Claude, togli i dati personali. Questo plugin lo fa per te, **sul tuo computer**, e ti lascia una tabella per rimetterli dopo.
 
-Creato da Amir Piccardo, DPO e sviluppatore di [OpicAI](https://opicai.it).
+Creato da Amir Piccardo, DPO e sviluppatore di [PIC AI](https://opicai.it).
 
 ## Cosa toglie
 Email, codici fiscali, partite IVA, IBAN, carte di pagamento, telefoni italiani, date di nascita, indirizzi, targhe, numeri di documenti. I **nomi di persona** li riconosce Claude leggendo il testo, perché con regole fisse si sbaglia troppo.
@@ -16,7 +16,7 @@ Dopo:
 
 ## Installazione (Claude Code)
 ```
-/plugin marketplace add teamopicai/plugin-opicai
+/plugin marketplace add amirpiccardo/plugin-opicai
 /plugin install anonimizza-dati@plugin-opicai
 ```
 Poi chiedi: *"anonimizza questo testo"*.

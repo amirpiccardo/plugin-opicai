@@ -1,11 +1,11 @@
 {
   "name": "plugin-opicai",
   "owner": {
-    "name": "OpicAI",
+    "name": "PIC AI",
     "url": "https://opicai.it"
   },
   "metadata": {
-    "description": "Plugin gratuiti di OpicAI per Claude Code"
+    "description": "Plugin gratuiti di PIC AI per Claude Code"
   },
   "plugins": [
     {

@@ -5,7 +5,7 @@ description: Scrive le risposte alle recensioni Google (e TripAdvisor, TheFork, 
 
 # Risposte alle recensioni
 
-Plugin gratuito di OpicAI. Aiuta il titolare di un'attività a rispondere alle recensioni in poco tempo, con risposte vere e personali.
+Plugin gratuito di PIC AI. Aiuta il titolare di un'attività a rispondere alle recensioni in poco tempo, con risposte vere e personali.
 
 ## 1. Prima di scrivere: la scheda del locale
 
