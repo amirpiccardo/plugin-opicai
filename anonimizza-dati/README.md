@@ -2,7 +2,7 @@
 
 Prima di incollare una mail, un preventivo o un documento in ChatGPT o Claude, togli i dati personali. Questo plugin lo fa per te, **sul tuo computer**, e ti lascia una tabella per rimetterli dopo.
 
-Creato da Amir Piccardo, DPO e sviluppatore di [EPIC AI](https://picaiautomation.it).
+Creato da Amir Piccardo, DPO e sviluppatore di [EPIC AI](https://epicai.it).
 
 ## Cosa toglie
 Email, codici fiscali, partite IVA, IBAN, carte di pagamento, telefoni italiani, date di nascita, indirizzi, targhe, numeri di documenti. I **nomi di persona** li riconosce Claude leggendo il testo, perché con regole fisse si sbaglia troppo.

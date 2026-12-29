@@ -2,8 +2,8 @@
   "name": "anonimizza-dati",
   "version": "1.0.0",
   "description": "Toglie i dati personali da un testo prima di incollarlo in un chatbot, e li rimette dopo. Di Amir Piccardo, DPO di EPIC AI.",
-  "author": { "name": "EPIC AI", "url": "https://picaiautomation.it" },
-  "homepage": "https://picaiautomation.it",
+  "author": { "name": "EPIC AI", "url": "https://epicai.it" },
+  "homepage": "https://epicai.it",
   "license": "MIT",
   "keywords": ["privacy", "gdpr", "anonimizzazione", "dpo", "chatgpt"]
 }

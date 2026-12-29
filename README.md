@@ -1,6 +1,6 @@
 # Plugin gratuiti di EPIC AI per Claude
 
-Raccolta dei plugin gratuiti di [EPIC AI](https://picaiautomation.it) per Claude Code.
+Raccolta dei plugin gratuiti di [EPIC AI](https://epicai.it) per Claude Code.
 
 ## Come si installano
 ```
